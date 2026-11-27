@@ -652,6 +652,30 @@ body{
     padding-top: 30px;
     font-weight: 900;
 }
+
+.skills-category {
+    width: 100%;
+    margin-bottom: 45px;
+}
+
+.category-header {
+    width: 90%;
+    margin: 0 auto 10px auto;
+    text-align: left;
+    font-family: raleway;
+    font-size: 25px;
+    font-weight: 700;
+    color: whitesmoke;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 95%;
+    margin: 0 auto;
+    gap: 30px 3%;
+}
+
 .skills-content{
     height: auto;
     width:100%;
@@ -660,18 +684,17 @@ body{
 }
 .skill-html{
     height: auto;
-    width: 45%;
-    padding: 0%;
+    width: 100%;
+    padding: 5px 1.5% 30px;
     position: relative;
     font-family: poppins;
-    color:whitesmoke;
-    display: inline-block;
-    padding:1.5%;
+    color: whitesmoke;
+    box-sizing: border-box;
 }
 .skill-text{
-    width:80%;
+    width: 80%;
     position: relative;
-    height: 50px;
+    height: 35px;
 }
 .html{
     display: inline-block;
@@ -691,7 +714,8 @@ body{
     position: absolute;
     right: 5%;
 }
-
+/*SKILLS */
+/*PROGRAMMING LANGUAGES*/
 .html-prog{
    width:100%;
    height:40px;
@@ -754,7 +778,23 @@ body{
     border-radius: 10px;
     background: #c70039;
 }
-.blender-progress{
+/*FRAMEWORKS*/
+.dotnet-progress{
+    position: absolute;
+    top:10%;
+    left:1%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    font-family: poppins;
+    justify-content: center;
+    transition: all .4s ease;
+    width:60%;
+    border-radius: 10px;
+    background: #c70039;
+}
+/*GAME ENGINES*/
+.unity-progress{
     position: absolute;
     top:10%;
     left:1%;
@@ -762,7 +802,7 @@ body{
     display: flex;
     align-items: center;
     justify-content: center;
-    width:65%;
+    width:80%;
     border-radius: 10px;
     background: #c70039;
     transition: all .4s ease;
@@ -780,6 +820,34 @@ body{
     background: #c70039;
     transition: all .4s ease;
 }
+.monogame-progress{
+    position: absolute;
+    top:10%;
+    left:1%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:40%;
+    border-radius: 10px;
+    background: #c70039;
+    transition: all .4s ease;
+}
+
+/*CREATIVE TOOLS*/
+.blender-progress{
+    position: absolute;
+    top:10%;
+    left:1%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:65%;
+    border-radius: 10px;
+    background: #c70039;
+    transition: all .4s ease;
+}
 .aseprite-progress{
     position: absolute;
     top:10%;
@@ -793,6 +861,130 @@ body{
     background: #c70039;
     transition: all .4s ease;
 }
+
+/*WORKING METHODS*/
+.scrum-progress{
+    position: absolute;
+    top:10%;
+    left:1%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:90%;
+    border-radius: 10px;
+    background: #c70039;
+    transition: all .4s ease;
+}
+.agile-progress{
+    position: absolute;
+    top:10%;
+    left:1%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:70%;
+    border-radius: 10px;
+    background: #c70039;
+    transition: all .4s ease;
+}
+.oop-progress{
+    position: absolute;
+    top:10%;
+    left:1%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:90%;
+    border-radius: 10px;
+    background: #c70039;
+    transition: all .4s ease;
+}
+
+/*VERSION CONTROL*/
+.git-progress{
+    position: absolute;
+    top:10%;
+    left:1%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:90%;
+    border-radius: 10px;
+    background: #c70039;
+    transition: all .4s ease;
+}
+.github-progress{
+    position: absolute;
+    top:10%;
+    left:1%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:60%;
+    border-radius: 10px;
+    background: #c70039;
+    transition: all .4s ease;
+}
+.gitlab-progress{
+    position: absolute;
+    top:10%;
+    left:1%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:30%;
+    border-radius: 10px;
+    background: #c70039;
+    transition: all .4s ease;
+}
+
+/*SOFTWARE TOOLS*/
+.vscode-progress{
+    position: absolute;
+    top:10%;
+    left:1%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:60%;
+    border-radius: 10px;
+    background: #c70039;
+    transition: all .4s ease;
+}
+.vs-progress{
+    position: absolute;
+    top:10%;
+    left:1%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:75%;
+    border-radius: 10px;
+    background: #c70039;
+    transition: all .4s ease;
+}
+.androidstudio-progress{
+    position: absolute;
+    top:10%;
+    left:1%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:40%;
+    border-radius: 10px;
+    background: #c70039;
+    transition: all .4s ease;
+}
+
 .portfolio-header{
     height: auto;
     width: 100%;
