@@ -595,8 +595,23 @@ body{
     overflow: hidden;
     animation: opacity 1.4s ease ;
 }
+
+.about-icon {
+    font-size: 65px;
+    color: white;
+}
+
 .service-img{
-    text-align: center;
+    width: 120px;
+    height: 120px;
+    background: #c70039;
+    border-radius: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 30px auto;
 }
 
 .service-img img{
@@ -1753,6 +1768,10 @@ form button:hover{
 }
 .color-selector li{
   list-style: none;
+}
+
+.textHighlight{
+    color: #c70039;
 }
 
 /*
